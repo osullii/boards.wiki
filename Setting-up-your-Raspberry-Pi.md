@@ -1,0 +1,20 @@
+### Accessing your Raspberry Pi via SSH Tunnel
+
+[Click here](https://youtu.be/0wn44MbxtZw) for an easy to follow screencast that demonstrates how to do this.
+
+You'll need:
+* an Ethernet Cable
+* A Raspberry Pi
+* A wireless router
+* Your wireless router's IP address (usually written on the device)
+
+When connected via SSH to your Raspberry Pi, the next step is to make sure you have ruby installed. Ruby's version command (aliased as '-v') should return a version number if ruby is installed on your Raspberry Pi.
+
+```ruby
+ruby -v
+```
+
+If not, you can install ruby like this:
+```bash
+sudo apt-get install ruby
+```
