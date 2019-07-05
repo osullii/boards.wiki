@@ -8,6 +8,8 @@ You'll need:
 * A wireless router
 * Your wireless router's IP address (usually written on the device)
 
+### Installing ruby on your Raspberry Pi.
+
 When connected via SSH to your Raspberry Pi, the next step is to make sure you have ruby installed. Ruby's version command (aliased as '-v') should return a version number if ruby is installed on your Raspberry Pi.
 
 ```ruby
