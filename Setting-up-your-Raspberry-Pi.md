@@ -28,3 +28,11 @@ If your Raspberry Pi's ruby version is less than 2.3.0, make sure to install a b
 ```bash
 gem install bundler -v '<2.0'
 ```
+Otherwise install bundler as normal
+```bash
+gem install bundler
+```
+### Install Thor on your Raspberry Pi.
+```bash
+gem install thor
+```
