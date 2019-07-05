@@ -22,7 +22,7 @@ If not, you can install ruby like this:
 sudo apt-get install ruby
 ```
 
-### Installing ruby on your Raspberry Pi.
+### Installing Bundler on your Raspberry Pi.
 
 If your Raspberry Pi's ruby version is less than 2.3.0, make sure to install a bundler gem that is *less than 2.0*.
 ```bash
