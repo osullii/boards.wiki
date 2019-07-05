@@ -9,7 +9,7 @@ You'll need:
 * Your wireless router's IP address (usually written on the device)
 
 
-### Installing ruby on your Raspberry Pi
+### Install ruby on your Raspberry Pi
 
 When connected via SSH to your Raspberry Pi, the next step is to make sure you have ruby installed. Ruby's version command (aliased as '-v') should return a version number if ruby is installed on your Raspberry Pi.
 
@@ -22,7 +22,7 @@ If not, you can install ruby like this:
 sudo apt-get install ruby
 ```
 
-### Installing Bundler on your Raspberry Pi.
+### Install Bundler on your Raspberry Pi.
 
 If your Raspberry Pi's ruby version is less than 2.3.0, make sure to install a bundler gem that is **less than 2.0**.
 ```bash
