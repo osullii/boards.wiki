@@ -1,6 +1,6 @@
 ### Accessing your Raspberry Pi via SSH Tunnel
 
-[Click here](https://youtu.be/0wn44MbxtZw) for an easy to follow screencast that demonstrates how to do this.
+[Click here](https://youtu.be/0wn44MbxtZw) for an easy to follow screencast that demonstrates how to do this. Thank you to @ICT Hub for creating and posting this video.
 
 You'll need:
 * an Ethernet Cable
