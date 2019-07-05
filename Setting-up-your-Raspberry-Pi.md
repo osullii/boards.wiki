@@ -36,3 +36,6 @@ gem install bundler
 ```bash
 gem install thor
 ```
+
+### You're good to go!
+With a version of ruby installed on your Raspberry Pi and these gems installed, you are ready to use Boards to program your Raspberry Pi.
