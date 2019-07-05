@@ -24,7 +24,7 @@ sudo apt-get install ruby
 
 ### Installing Bundler on your Raspberry Pi.
 
-If your Raspberry Pi's ruby version is less than 2.3.0, make sure to install a bundler gem that is *less than 2.0*.
+If your Raspberry Pi's ruby version is less than 2.3.0, make sure to install a bundler gem that is **less than 2.0**.
 ```bash
 gem install bundler -v '<2.0'
 ```
